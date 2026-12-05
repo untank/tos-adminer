@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Adminer"
+auth = "明日晴"
+descript = "面向 TOS 7 的 Web 数据库管理工具，可连接 PostgreSQL/MySQL/SQLite 等数据库。"
+release_note = "6.3.1-1：TOS Docker 正式版。"
+important = "Apache-2.0 or GPL-2.0，源码：https://github.com/vrana/adminer"
+
+[zh-hk]
+name = "Adminer"
+auth = "明日晴"
+descript = "面向 TOS 7 的 Web 資料庫管理工具，可連接 PostgreSQL/MySQL/SQLite 等資料庫。"
+release_note = "6.3.1-1：TOS Docker 正式版。"
+important = "Apache-2.0 or GPL-2.0，原始碼：https://github.com/vrana/adminer"
+
+[en-us]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[ko-kr]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[ja-jp]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[de-de]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[fr-fr]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[it-it]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[es-es]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[hu-hu]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[pl-pl]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[tr-tr]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[ru-ru]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[pt-pt]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[cs-cz]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[da-dk]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[nl-nl]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[nb-no]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[sv-se]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[el-gr]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[ro-ro]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[th-th]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[vi-vn]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[id-id]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[ar-sa]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
+
+[he-il]
+name = "Adminer"
+auth = "明日晴"
+descript = "Web database manager for TOS 7: connect to PostgreSQL, MySQL, SQLite and more from the browser."
+release_note = "6.3.1-1: TOS Docker release."
+important = "Apache-2.0 or GPL-2.0, source: https://github.com/vrana/adminer"
