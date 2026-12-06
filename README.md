@@ -1,7 +1,7 @@
 # Adminer for TOS 7 · Docker application
 
 TOS 7 Docker application package for [Adminer](https://www.adminer.org/)
-6.3.1 (package version `6.3.1-1`). App Center installs it through DockerEngine
+6.3.1 (package version `6.3.1-2`). App Center installs it through DockerEngine
 and runs the upstream `adminer:6.3.1` image.
 
 ## What it does
